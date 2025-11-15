@@ -61,3 +61,8 @@ claudedocs/content_generation_test_result.txt
 
 # 카페노하우 원본 (용량 큼)
 *.egg
+
+# EBOOK 원본 콘텐츠 (다듬기 전, 로컬만 보관)
+*.txt
+!.env.example
+!requirements.txt
